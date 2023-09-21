@@ -12,8 +12,8 @@ app = Flask(__name__)
 
 def download_file():
     
-    file_path = 'C:\\Users\\Radhika\\Desktop\\Eduonix\\Radhika_Sheelvant_DME_Resume1.pdf'  # Change this to the actual file path
-  
+    file_path = 'C:\\Users\\Radhika\\Desktop\\Eduonix\\Radhika_Sheelvant_DME_Resume1.pdf'
+
     file_name = 'downloaded_file.txt'  
 
     return send_file(file_path, as_attachment=True, attachment_filename=file_name)
